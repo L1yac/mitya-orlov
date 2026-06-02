@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>mitya-orlov | Official Distribution — VedaPulse & Healeex</title>
+  <meta name="description" content="Official distribution of VedaPulse HRV diagnostics and Healeex Synergotron therapy — backed by training, support, and the curation of MSc. Dmitry Orlov.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<header id="site-header">
+  <nav class="nav-inner" aria-label="Main navigation">
+
+    <a href="index.html" class="nav-logo" aria-label="mitya-orlov home">
+      mitya<span>-orlov</span>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#products">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#for-whom">For Whom</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#faqs">FAQs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="nav-mobile-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+  </nav>
+</header>
+
+<!-- ===== DOCUMENT BODY ===== -->
+<main class="document-body">
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero-section dark-plate">
+    <div class="hero-phone-frame">
+      <div class="hero-bg">
+        <div class="image-parallax-frame-outer">
+          <div class="image-parallax-frame-inner">
+            <img
+              src="assets/hero-header.png"
+              alt="VedaPulse and Healeex devices side by side in a clinical setting"
+              fetchpriority="high"
+              loading="eager"
+              style="object-position: center;"
+            >
+          </div>
+        </div>
+        <div class="hero-bg-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow motion-wrapper">Official Distribution · Curated by MSc. Dmitry Orlov</p>
+
+        <h1 class="display-2 hero-headline" aria-label="Where ancient wisdom meets modern technology.">
+          <span class="animated-text">
+            <span class="animated-word">Where ancient</span>
+          </span>
+          <span class="animated-text">
+            <span class="animated-word">wisdom meets</span>
+          </span>
+          <span class="animated-text">
+            <span class="animated-word">modern technology.</span>
+          </span>
+        </h1>
+
+        <p class="body-xl hero-subtitle motion-wrapper delay-3">
+          Two bioenergetic technologies — VedaPulse HRV diagnostics and Healeex Synergotron therapy — distributed with training, support, and clinical curation.
+        </p>
+
+        <div class="hero-actions motion-wrapper delay-4">
+          <a href="#products" class="btn btn-primary btn-lg">See Products</a>
+          <a href="#contact" class="btn btn-secondary-light btn-lg">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">scroll</div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS — Two symmetrical 3D animated cards ===== -->
+  <style>
+    #products-row { display:flex; gap:clamp(1rem,2.5vw,2rem); justify-content:center; align-items:stretch; flex-wrap:nowrap; }
+    #vedaScene, #healeexScene { width:400px; max-width:calc(50% - 1rem); flex-shrink:0; perspective:1100px; }
+    @media(max-width:680px) {
+      #products-row { flex-direction:column; align-items:center; }
+      #vedaScene, #healeexScene { width:100%; max-width:420px; }
+    }
+  </style>
+  <section id="products" style="background:var(--dark);padding:var(--section-pad-v) 0;position:relative;">
+
+    <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(201,168,76,0.06) 0%,transparent 70%);pointer-events:none;"></div>
+
+    <div class="container" style="position:relative;z-index:1;">
+
+      <div style="text-align:center;max-width:640px;margin:0 auto clamp(2rem,4vw,3.5rem);">
+        <p class="eyebrow text-gold mb-sm">Our Products</p>
+        <h2 class="headline-2" style="color:var(--cream);">Two technologies, one trusted source.</h2>
+        <p class="body-lg" style="color:rgba(245,240,232,.7);margin-top:.875rem;">
+          Diagnose with VedaPulse. Restore with Healeex. Each device is officially distributed and clinically curated.
+        </p>
+      </div>
+
+      <div id="products-row">
+
+        <!-- VedaPulse 3D Card -->
+        <div id="vedaScene">
+          <div id="vedaCard" style="position:relative;border-radius:1.5rem;overflow:hidden;background:var(--warm-white);display:flex;flex-direction:column;height:100%;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(201,168,76,.18);transition:transform .08s ease,box-shadow .08s ease;will-change:transform;">
+            <div style="width:100%;height:220px;overflow:hidden;background:var(--cream);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+              <img src="veda.png" alt="VedaPulse" loading="lazy" style="max-width:100%;max-height:100%;object-fit:contain;padding:1.5rem;">
+            </div>
+            <div style="padding:1.5rem;display:flex;flex-direction:column;gap:.75rem;flex:1;">
+              <span class="tag">HRV Diagnostics</span>
+              <h3 style="font-size:1.5rem;font-weight:800;letter-spacing:-.02em;color:var(--dark);line-height:1.15;">VedaPulse</h3>
+              <p style="color:var(--text-muted);font-size:.9375rem;line-height:1.6;flex:1;">Five-minute HRV pulse-wave analysis. Reveals organ energy balance, Ayurvedic constitution, and nervous system state in a single non-invasive session.</p>
+              <a href="vedapulse.html" class="btn btn-primary btn-lg" style="align-self:flex-start;margin-top:.5rem;">See Product</a>
+            </div>
+            <div id="vedaGlare" style="position:absolute;inset:0;border-radius:1.5rem;pointer-events:none;opacity:0;transition:opacity .15s ease;"></div>
+          </div>
+        </div>
+
+        <!-- Healeex 3D Card -->
+        <div id="healeexScene">
+          <div id="healeexCard" style="position:relative;border-radius:1.5rem;overflow:hidden;background:var(--warm-white);display:flex;flex-direction:column;height:100%;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(201,168,76,.18);transition:transform .08s ease,box-shadow .08s ease;will-change:transform;">
+            <div style="width:100%;height:220px;overflow:hidden;flex-shrink:0;">
+              <img src="productos/Healeex/Brand kit/Healeex Images/Healeex Product Images/Copy of 001.png" alt="Healeex Synergotron" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
+            </div>
+            <div style="padding:1.5rem;display:flex;flex-direction:column;gap:.75rem;flex:1;">
+              <span class="tag">Plasma Therapy</span>
+              <h3 style="font-size:1.5rem;font-weight:800;letter-spacing:-.02em;color:var(--dark);line-height:1.15;">Healeex Synergotron</h3>
+              <p style="color:var(--text-muted);font-size:.9375rem;line-height:1.6;flex:1;">Plasma electromagnetic therapy for cellular regeneration. Used by physiotherapists and integrative practitioners for recovery and rebalancing.</p>
+              <div style="display:flex;gap:.625rem;flex-wrap:wrap;margin-top:.5rem;">
+                <a href="healeex.html" class="btn btn-primary btn-lg">See Product</a>
+                <a href="https://healeex.com/products/healeex?ref=MO15&variant=62707544162653" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-light btn-lg">Buy Direct</a>
+              </div>
+            </div>
+            <div id="healeexGlare" style="position:absolute;inset:0;border-radius:1.5rem;pointer-events:none;opacity:0;transition:opacity .15s ease;"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <script>
+    (function(){
+      function init3d(sceneId, cardId, glareId) {
+        var scene=document.getElementById(sceneId), card=document.getElementById(cardId), glare=document.getElementById(glareId);
+        if(!scene||!card) return;
+        var s0='0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(201,168,76,.18)';
+        var sH='0 36px 80px rgba(0,0,0,.65),0 0 0 1px rgba(201,168,76,.34)';
+        scene.addEventListener('mousemove',function(e){
+          var r=scene.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+          card.style.transform='rotateX('+((0.5-y)*14)+'deg) rotateY('+((x-0.5)*20)+'deg) scale(1.04)';
+          card.style.boxShadow=sH;
+          if(glare){glare.style.background='radial-gradient(circle at '+(x*100)+'% '+(y*100)+'%,rgba(255,255,255,.18) 0%,transparent 55%)';glare.style.opacity='1';}
+        });
+        scene.addEventListener('mouseleave',function(){
+          card.style.transform='rotateX(0) rotateY(0) scale(1)';
+          card.style.boxShadow=s0;
+          if(glare) glare.style.opacity='0';
+        });
+      }
+      init3d('vedaScene','vedaCard','vedaGlare');
+      init3d('healeexScene','healeexCard','healeexGlare');
+    })();
+    </script>
+
+  </section>
+
+  <!-- ===== SEMINAR BANNER ===== -->
+  <section id="seminar" class="section-wrapper" style="padding:var(--section-pad-v) 0; background:#0d2318; position:relative; overflow:hidden;">
+
+    <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(ellipse 90% 70% at 65% 50%,rgba(201,168,76,0.07) 0%,transparent 70%);pointer-events:none;"></div>
+
+    <style>
+      .seminar-urgency-badge{display:inline-flex;align-items:center;gap:.45rem;background:rgba(201,168,76,.13);border:1px solid rgba(201,168,76,.45);color:#C9A84C;font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;padding:.35rem .9rem;border-radius:2rem;margin-bottom:1.25rem}
+      .seminar-urgency-badge::before{content:'';width:8px;height:8px;background:#C9A84C;border-radius:50%;animation:sdot 1.5s ease-in-out infinite}
+      @keyframes sdot{0%,100%{opacity:1;transform:scale(1);box-shadow:0 0 0 0 rgba(201,168,76,.6)}50%{opacity:.5;transform:scale(1.4);box-shadow:0 0 0 6px rgba(201,168,76,0)}}
+      .seminar-cd{display:flex;gap:.5rem;align-items:center;margin-top:1.75rem}
+      .seminar-cd-unit{text-align:center;min-width:3.5rem;background:rgba(255,255,255,.04);border:1px solid rgba(201,168,76,.18);border-radius:.6rem;padding:.5rem .4rem .35rem}
+      .seminar-cd-unit span{display:block;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;color:var(--cream);line-height:1;font-variant-numeric:tabular-nums}
+      .seminar-cd-unit small{display:block;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(245,240,232,.4);margin-top:.2rem}
+      .seminar-cd-sep{color:rgba(201,168,76,.4);font-size:1.8rem;font-weight:300;line-height:1;padding-bottom:.5rem}
+      .seminar-card-scene{flex:1;min-width:280px;max-width:500px;perspective:900px;margin:0 auto}
+      .seminar-card-3d{position:relative;width:100%;border-radius:1.25rem;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.6),0 10px 25px rgba(0,0,0,.35),0 0 0 1px rgba(201,168,76,.22);transform:rotateX(0) rotateY(0) scale(1);transition:transform .08s ease,box-shadow .08s ease;will-change:transform;cursor:default}
+      .seminar-card-3d img{display:block;width:100%;height:auto;border-radius:1.25rem}
+      .seminar-card-glare{position:absolute;inset:0;border-radius:1.25rem;background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.18) 0%,transparent 60%);opacity:0;pointer-events:none;transition:opacity .15s ease}
+      .seminar-card-scene:hover .seminar-card-glare{opacity:1}
+      .seminar-event-inner{display:flex;flex-wrap:wrap;gap:clamp(2.5rem,6vw,5rem);align-items:center;justify-content:space-between}
+      .seminar-event-meta{flex:1;min-width:280px;max-width:480px}
+      .seminar-detail-row{display:flex;align-items:center;gap:.75rem;color:rgba(245,240,232,.8);font-size:1rem;margin-bottom:.5rem}
+      .seminar-detail-row strong{color:var(--cream)}
+      .seminar-cta-row{display:flex;flex-wrap:wrap;gap:.875rem;align-items:center;margin-top:2rem}
+      @media(max-width:700px){.seminar-event-inner{flex-direction:column-reverse}.seminar-card-scene{max-width:100%}}
+    </style>
+
+    <div class="container">
+      <div class="seminar-event-inner motion-wrapper">
+
+        <!-- Meta -->
+        <div class="seminar-event-meta">
+          <span class="seminar-urgency-badge">Happening in <span id="seminar-days-badge">20</span> days</span>
+          <p class="eyebrow text-gold mb-sm">Live Seminar · Malaysia</p>
+          <h2 class="headline-2" style="color:var(--cream);margin-bottom:.75rem;line-height:1.15;">
+            Modern Technologies<br>for Your Ideal Lifestyle
+          </h2>
+          <p class="body-lg" style="color:rgba(245,240,232,.7);max-width:430px;margin-bottom:1.25rem;">
+            Hands-on with GDV Bio-Well, VedaPulse, Healeex cold plasma, Akabane meridian balancing, and EHF therapy — you try every device live. With Mitya Orlov and specialists in TCM, Ayurveda, Vaastu &amp; nutrition.
+          </p>
+          <div class="seminar-detail-row">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span><strong>20–21 June 2026</strong></span>
+          </div>
+          <div class="seminar-detail-row">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span><strong>Kuala Lumpur, Malaysia</strong></span>
+          </div>
+
+          <!-- Countdown -->
+          <div class="seminar-cd" id="seminarCd">
+            <div class="seminar-cd-unit"><span id="cd-days">20</span><small>days</small></div>
+            <div class="seminar-cd-sep">:</div>
+            <div class="seminar-cd-unit"><span id="cd-hours">00</span><small>hrs</small></div>
+            <div class="seminar-cd-sep">:</div>
+            <div class="seminar-cd-unit"><span id="cd-mins">00</span><small>min</small></div>
+            <div class="seminar-cd-sep">:</div>
+            <div class="seminar-cd-unit"><span id="cd-secs">00</span><small>sec</small></div>
+          </div>
+
+          <!-- CTA -->
+          <div class="seminar-cta-row">
+            <a href="mailto:i@mityaorlov.ru" class="btn btn-primary btn-lg">Reserve Your Spot →</a>
+            <a href="https://t.me/Mitya_Orlov" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-light btn-lg">Ask on Telegram</a>
+          </div>
+          <p style="margin-top:.9rem;font-size:.78rem;color:rgba(245,240,232,.3);">
+            <a href="seminario.pdf" target="_blank" rel="noopener noreferrer" style="color:rgba(201,168,76,.55);text-decoration:underline;">Download full programme ↗</a>
+          </p>
+        </div>
+
+        <!-- 3D Card -->
+        <div class="seminar-card-scene" id="seminarCardScene">
+          <div class="seminar-card-3d" id="seminarCard3d">
+            <img src="seminar2.png" alt="Modern Technologies for Your Ideal Lifestyle — seminar poster, Kuala Lumpur 20-21 June 2026" loading="lazy">
+            <div class="seminar-card-glare" id="seminarCardGlare"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <script>
+    (function(){
+      // 3D tilt
+      var scene=document.getElementById('seminarCardScene'),card=document.getElementById('seminarCard3d'),glare=document.getElementById('seminarCardGlare');
+      if(scene&&card){
+        scene.addEventListener('mousemove',function(e){
+          var r=scene.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+          var rx=(0.5-y)*16,ry=(x-0.5)*22;
+          card.style.transform='rotateX('+rx+'deg) rotateY('+ry+'deg) scale(1.04)';
+          card.style.boxShadow='0 35px 80px rgba(0,0,0,.65),0 12px 28px rgba(0,0,0,.38),0 0 0 1px rgba(201,168,76,.35)';
+          if(glare)glare.style.background='radial-gradient(circle at '+(x*100)+'% '+(y*100)+'%,rgba(255,255,255,.2) 0%,transparent 55%)';
+        });
+        scene.addEventListener('mouseleave',function(){
+          card.style.transform='rotateX(0) rotateY(0) scale(1)';
+          card.style.boxShadow='0 30px 70px rgba(0,0,0,.6),0 10px 25px rgba(0,0,0,.35),0 0 0 1px rgba(201,168,76,.22)';
+        });
+      }
+      // Countdown — June 20 2026 09:00 KL (UTC+8 = 01:00 UTC)
+      var target=new Date('2026-06-20T01:00:00Z');
+      function pad(n){return n<10?'0'+n:''+n;}
+      function tick(){
+        var diff=target-new Date();
+        if(diff<=0)return;
+        var d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+        var dEl=document.getElementById('cd-days'),hEl=document.getElementById('cd-hours'),mEl=document.getElementById('cd-mins'),sEl=document.getElementById('cd-secs'),bEl=document.getElementById('seminar-days-badge');
+        if(dEl)dEl.textContent=pad(d);if(hEl)hEl.textContent=pad(h);if(mEl)mEl.textContent=pad(m);if(sEl)sEl.textContent=pad(s);if(bEl)bEl.textContent=d;
+      }
+      tick();setInterval(tick,1000);
+    })();
+    </script>
+
+  </section>
+
+  <!-- ===== REVIEWS CAROUSEL ===== -->
+  <section class="reviews-section cream-plate section-wrapper" data-carousel>
+    <div class="container">
+      <div class="motion-wrapper" style="max-width: 720px;">
+        <p class="eyebrow text-gold mb-sm">Real Reviews</p>
+        <h2 class="headline-2">What practitioners say.</h2>
+        <p class="body-lg text-muted" style="margin-top: 0.75rem;">
+          Verified testimonials from clinicians, athletes, and patients using VedaPulse and the Healeex Synergotron.
+        </p>
+      </div>
+    </div>
+
+    <div class="reviews-track-wrapper">
+      <div class="carousel-track reviews-track">
+
+        <!-- VedaPulse — Dr. Vasant Lad -->
+        <article class="review-card product-card">
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+          </div>
+          <p class="review-quote">You are the first scientist who created such accurate algorithm. Everything I found out in this patient, your device could also see.</p>
+          <div class="review-meta">
+            <div class="review-avatar"><img src="assets/reviews/dr-vasant-lad.jpg" alt="Dr. Vasant Lad" loading="lazy"></div>
+            <div>
+              <div class="review-name">Dr. Vasant Lad</div>
+              <div class="review-source">Director, Ayurvedic Institute · VedaPulse</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- VedaPulse — Dr. Stefano Calamita -->
+        <article class="review-card product-card">
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+          </div>
+          <p class="review-quote">VedaPulse is one of the most valid and comprehensive technologies I have ever tried.</p>
+          <div class="review-meta">
+            <div class="review-avatar"><img src="assets/reviews/dr-stefano-calamita.jpg" alt="Dr. Stefano Calamita" loading="lazy"></div>
+            <div>
+              <div class="review-name">Dr. Stefano Calamita</div>
+              <div class="review-source">CEO Erbofarmosan · WUH4HS · VedaPulse</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- VedaPulse — Cornelis Peters -->
+        <article class="review-card product-card">
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+          </div>
+          <p class="review-quote">For the first time in history, there is an incredibly sensitive system that translates pulse diagnosis into readable information.</p>
+          <div class="review-meta">
+            <div class="review-avatar"><img src="assets/reviews/dr-cornelis-peters.jpg" alt="Cornelis Peters" loading="lazy"></div>
+            <div>
+              <div class="review-name">Cornelis Peters</div>
+              <div class="review-source">Director, Europa Ayurveda Centrum · VedaPulse</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- VedaPulse — Swami Sadashiva Tirtha -->
+        <article class="review-card product-card">
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+          </div>
+          <p class="review-quote">VedaPulse gives me even deeper insights than possible using just my fingers to take the pulse.</p>
+          <div class="review-meta">
+            <div class="review-avatar"><img src="assets/reviews/swami-sadashiva-tirtha.jpg" alt="Swami Sadashiva Tirtha" loading="lazy"></div>
+            <div>
+              <div class="review-name">Swami Sadashiva Tirtha, D.Sc.</div>
+              <div class="review-source">Author, The Ayurveda Encyclopedia · VedaPulse</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Healeex — Ivan Kvesic -->
+        <article class="review-card product-card">
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+          </div>
+          <p class="review-quote">A precise, controlled therapy that complements manual techniques without replacing them.</p>
+          <div class="review-meta">
+            <div class="review-avatar review-avatar-initials">IK</div>
+            <div>
+              <div class="review-name">Ivan Kvesic</div>
+              <div class="review-source">Physiotherapist · Healeex (via Trustindex)</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Healeex — Brkić Renata -->
+        <article class="review-card product-card">
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+          </div>
+          <p class="review-quote">After 6 surgeries in 12 months, Healeex played a key role in supporting fast and smooth healing, with visible scar improvement three weeks post-surgery.</p>
+          <div class="review-meta">
+            <div class="review-avatar review-avatar-initials">BR</div>
+            <div>
+              <div class="review-name">Brkić Renata</div>
+              <div class="review-source">Patient · Healeex (via Trustindex)</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Healeex — Branimir Bosnjak -->
+        <article class="review-card product-card">
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+          </div>
+          <p class="review-quote">Resolved tennis elbow completely within several treatments while continuing sports activities.</p>
+          <div class="review-meta">
+            <div class="review-avatar review-avatar-initials">BB</div>
+            <div>
+              <div class="review-name">Branimir Bosnjak</div>
+              <div class="review-source">Athlete · Healeex (via Trustindex)</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Healeex — Grgur Kovačić -->
+        <article class="review-card product-card">
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+          </div>
+          <p class="review-quote">Noticed major inflammation reduction within five minutes. Purchased one for personal use and another for our physical therapy practice.</p>
+          <div class="review-meta">
+            <div class="review-avatar review-avatar-initials">GK</div>
+            <div>
+              <div class="review-name">Grgur Kovačić</div>
+              <div class="review-source">Physical Therapist · Healeex (via Trustindex)</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Healeex — Jovanovic Aleksandar -->
+        <article class="review-card product-card">
+          <div class="review-stars" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9"/></svg>
+          </div>
+          <p class="review-quote">Irreplaceable for pain therapy and elderly regeneration. I use it professionally and privately — even tested safely with pacemaker patients.</p>
+          <div class="review-meta">
+            <div class="review-avatar review-avatar-initials">JA</div>
+            <div>
+              <div class="review-name">Jovanovic Aleksandar</div>
+              <div class="review-source">Practitioner · Healeex (via Trustindex)</div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="reviews-nav">
+      <button class="carousel-btn prev" aria-label="Previous review">←</button>
+      <button class="carousel-dot" aria-label="Page 1"></button>
+      <button class="carousel-dot" aria-label="Page 2"></button>
+      <button class="carousel-dot" aria-label="Page 3"></button>
+      <button class="carousel-btn next" aria-label="Next review">→</button>
+    </div>
+  </section>
+
+  <!-- ===== FOR WHOM ===== -->
+  <section id="for-whom" class="section-wrapper cream-plate energy-flow-bg" style="padding: var(--section-pad-v) 0;">
+
+    <!-- Animated energy-flow background (decorative) -->
+    <div class="energy-flow" aria-hidden="true">
+      <span class="energy-blob energy-blob-gold"></span>
+      <span class="energy-blob energy-blob-sage"></span>
+      <span class="energy-blob energy-blob-deep"></span>
+
+      <svg class="energy-flow-svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path class="energy-flow-line energy-flow-line-1" d="M-50 160 C 200 80, 400 240, 600 160 S 1000 80, 1250 160" />
+        <path class="energy-flow-line energy-flow-line-2" d="M-50 300 C 220 220, 420 380, 620 300 S 1020 220, 1250 300" />
+        <path class="energy-flow-line energy-flow-line-3" d="M-50 440 C 240 360, 440 520, 640 440 S 1040 360, 1250 440" />
+        <path class="energy-flow-line energy-flow-line-4" d="M-50 580 C 260 500, 460 660, 660 580 S 1060 500, 1250 580" />
+        <path class="energy-flow-line energy-flow-line-5" d="M-50 720 C 280 640, 480 800, 680 720 S 1080 640, 1250 720" />
+      </svg>
+    </div>
+
+    <div class="container" style="position: relative; z-index: 1;">
+
+      <div class="motion-wrapper text-center" style="max-width: 680px; margin: 0 auto clamp(2.5rem, 5vw, 4rem);">
+        <p class="eyebrow text-gold mb-sm">For Whom</p>
+        <h2 class="headline-2">Built for professionals of wellness.</h2>
+      </div>
+
+      <div class="profiles-grid motion-stagger">
+
+        <div class="profile-item">
+          <div class="profile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/>
+              <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/>
+              <circle cx="20" cy="10" r="2"/>
+            </svg>
+          </div>
+          <p class="profile-name">Integrative<br>Medicine</p>
+        </div>
+
+        <div class="profile-item">
+          <div class="profile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C8 6 8 10 12 12c4-2 4-6 0-10z"/>
+              <path d="M12 12c-4 2-4 6 0 10 4-4 4-8 0-10z"/>
+              <path d="M2 12c4-4 8-4 10 0-2 4-6 4-10 0z"/>
+              <path d="M12 12c4-4 8-4 10 0-2 4-6 4-10 0z"/>
+            </svg>
+          </div>
+          <p class="profile-name">Ayurveda &amp;<br>TCM Therapists</p>
+        </div>
+
+        <div class="profile-item">
+          <div class="profile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11.5V8a2 2 0 1 1 4 0v4"/>
+              <path d="M9 11.5h6a2 2 0 0 1 2 2v3a4 4 0 0 1-4 4h-2a4 4 0 0 1-4-4v-3a2 2 0 0 1 2-2z"/>
+              <path d="M12 14v3"/>
+            </svg>
+          </div>
+          <p class="profile-name">Physiotherapists<br>&amp; Osteopaths</p>
+        </div>
+
+        <div class="profile-item">
+          <div class="profile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v4"/>
+              <path d="M12 18v4"/>
+              <path d="M4.93 4.93l2.83 2.83"/>
+              <path d="M16.24 16.24l2.83 2.83"/>
+              <path d="M2 12h4"/>
+              <path d="M18 12h4"/>
+              <path d="M4.93 19.07l2.83-2.83"/>
+              <path d="M16.24 7.76l2.83-2.83"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </div>
+          <p class="profile-name">Wellness Centres<br>&amp; Spas</p>
+        </div>
+
+        <div class="profile-item">
+          <div class="profile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"/>
+              <path d="M7 14l4-4 4 4 6-6"/>
+            </svg>
+          </div>
+          <p class="profile-name">Researchers &amp;<br>Biofeedback</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US — Layered sticky cards ===== -->
+  <section id="why-us" class="layered-card-section dark-plate">
+    <div class="container">
+
+      <div class="section-header motion-wrapper" style="max-width: 680px; margin-bottom: clamp(2.5rem, 5vw, 4rem);">
+        <p class="eyebrow text-gold mb-sm">Why Us</p>
+        <h2 class="headline-2" style="color: var(--cream);">Official distribution, expert curation.</h2>
+      </div>
+
+      <div class="layered-cards-container">
+
+        <!-- Card 1 — Official distribution + Curated by MSc. Orlov -->
+        <div class="layered-card-sticky-wrapper" style="margin-bottom: 1.5rem;">
+          <div class="layered-card cream-plate" style="box-shadow: 0 16px 56px rgba(0,0,0,0.32), 0 4px 16px rgba(0,0,0,0.14);">
+
+            <div class="layered-card-text">
+              <div style="display:flex;gap:1.25rem;align-items:flex-start;margin-bottom:1.5rem;">
+                <div style="width:48px;height:48px;border-radius:.75rem;background:rgba(201,168,76,.16);color:var(--gold-dark);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M8 13l-2 8 6-3 6 3-2-8"/><path d="M9.5 9l2 2 3-3.5"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size:1.125rem;font-weight:700;color:var(--dark);margin-bottom:.375rem;line-height:1.3;">Official Distribution</h3>
+                  <p style="color:var(--text-muted);font-size:.9375rem;line-height:1.6;">Direct partnership with the manufacturers of VedaPulse and Healeex — authentic devices, not third-party resale.</p>
+                </div>
+              </div>
+              <div style="height:1px;background:var(--border);margin-bottom:1.5rem;"></div>
+              <div style="display:flex;gap:1.25rem;align-items:flex-start;">
+                <div style="width:48px;height:48px;border-radius:.75rem;background:rgba(201,168,76,.16);color:var(--gold-dark);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/><path d="M16 4l1.5 1.5L21 2"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size:1.125rem;font-weight:700;color:var(--dark);margin-bottom:.375rem;line-height:1.3;">Curated by MSc. Orlov</h3>
+                  <p style="color:var(--text-muted);font-size:.9375rem;line-height:1.6;">Three decades of biophysics research and integrative medicine practice — every product is personally selected.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="layered-card-media">
+              <img src="dmitry/photos/dmitry-portrait.png" alt="MSc. Dmitry Orlov" loading="lazy" style="object-position: center top;">
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 2 — Clinical Training + Direct Support -->
+        <div class="layered-card-sticky-wrapper" style="margin-bottom: 1.5rem;">
+          <div class="layered-card white-plate" style="box-shadow: 0 16px 56px rgba(0,0,0,0.32), 0 4px 16px rgba(0,0,0,0.14);">
+
+            <div class="layered-card-text">
+              <div style="display:flex;gap:1.25rem;align-items:flex-start;margin-bottom:1.5rem;">
+                <div style="width:48px;height:48px;border-radius:.75rem;background:rgba(201,168,76,.16);color:var(--gold-dark);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6"/><path d="M2 10l10-5 10 5-10 5-10-5z"/><path d="M6 12v5a6 4 0 0 0 12 0v-5"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size:1.125rem;font-weight:700;color:var(--dark);margin-bottom:.375rem;line-height:1.3;">Clinical Training</h3>
+                  <p style="color:var(--text-muted);font-size:.9375rem;line-height:1.6;">Protocols, certification paths, and onboarding included with every device — so you start using it the day it arrives.</p>
+                </div>
+              </div>
+              <div style="height:1px;background:var(--border);margin-bottom:1.5rem;"></div>
+              <div style="display:flex;gap:1.25rem;align-items:flex-start;">
+                <div style="width:48px;height:48px;border-radius:.75rem;background:rgba(201,168,76,.16);color:var(--gold-dark);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2"/><rect x="2" y="14" width="6" height="6" rx="1"/><rect x="16" y="14" width="6" height="6" rx="1"/><path d="M16 17h6"/><path d="M2 17h6"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size:1.125rem;font-weight:700;color:var(--dark);margin-bottom:.375rem;line-height:1.3;">Direct Support</h3>
+                  <p style="color:var(--text-muted);font-size:.9375rem;line-height:1.6;">Local technical and clinical support — talk to a practitioner, not a call centre.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="layered-card-media">
+              <img src="productos/Healeex/Brand kit/Healeex Images/Healeex Physio Images/Copy of A142_10160708_C045.00_05_38_05.Still005.jpg" alt="Healeex device in a clinical training environment" loading="lazy">
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 3 — Warranty + Global Community -->
+        <div class="layered-card-sticky-wrapper">
+          <div class="layered-card" style="background:var(--medium);color:var(--cream);box-shadow:0 16px 56px rgba(0,0,0,0.32),0 4px 16px rgba(0,0,0,0.14);">
+
+            <div class="layered-card-text">
+              <div style="display:flex;gap:1.25rem;align-items:flex-start;margin-bottom:1.5rem;">
+                <div style="width:48px;height:48px;border-radius:.75rem;background:rgba(201,168,76,.2);color:var(--gold);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L3 6v6c0 5 4 9 9 10 5-1 9-5 9-10V6l-9-4z"/><path d="M9 12l2 2 4-4"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size:1.125rem;font-weight:700;color:var(--cream);margin-bottom:.375rem;line-height:1.3;">Manufacturer Warranty</h3>
+                  <p style="color:rgba(245,240,232,.72);font-size:.9375rem;line-height:1.6;">Full original warranty from the makers — covered repair, replacement parts, and software updates.</p>
+                </div>
+              </div>
+              <div style="height:1px;background:rgba(245,240,232,.15);margin-bottom:1.5rem;"></div>
+              <div style="display:flex;gap:1.25rem;align-items:flex-start;">
+                <div style="width:48px;height:48px;border-radius:.75rem;background:rgba(201,168,76,.2);color:var(--gold);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size:1.125rem;font-weight:700;color:var(--cream);margin-bottom:.375rem;line-height:1.3;">Global Community</h3>
+                  <p style="color:rgba(245,240,232,.72);font-size:.9375rem;line-height:1.6;">Connect with practitioners in 50+ countries using the same technologies — case studies and protocols shared.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="layered-card-media">
+              <img src="dmitry/photos/dmitry-resonance-conference.png" alt="MSc. Orlov speaking at the Resonance International Symposium" loading="lazy" style="object-position: center top;">
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQs ===== -->
+  <section id="faqs" class="section-wrapper cream-plate" style="padding: var(--section-pad-v) 0;">
+    <div class="container">
+      <div class="motion-wrapper" style="max-width: 720px; margin-bottom: clamp(2.5rem, 5vw, 4rem);">
+        <p class="eyebrow text-gold mb-sm">FAQs</p>
+        <h2 class="headline-2">Frequently asked questions.</h2>
+        <p class="body-lg text-muted" style="margin-top: 0.75rem;">
+          Practical answers about distribution, training, warranty, and how to start.
+        </p>
+      </div>
+
+      <div class="faq-container motion-wrapper">
+
+        <div class="faq-group">
+          <h3 class="faq-group-title">About mitya-orlov</h3>
+
+          <details class="faq-item">
+            <summary>Who is mitya-orlov?</summary>
+            <div class="faq-item-answer">
+              <p>mitya-orlov is the official distribution and curation channel for VedaPulse HRV diagnostics and the Healeex Synergotron — both personally selected and supported by MSc. Dmitry "Mitya" Orlov, a Russian biophysicist with over three decades of experience in integrative medicine and GDV/EPI bioelectrography.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you sell other products?</summary>
+            <div class="faq-item-answer">
+              <p>No. We focus exclusively on VedaPulse and Healeex because these are the two technologies MSc. Orlov works with daily. Curation matters more than catalogue size.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you process payments on this site?</summary>
+            <div class="faq-item-answer">
+              <p>No — informational site only. All purchases go directly through the producers, <a href="https://vedapulse.com/portal/" target="_blank" rel="noopener noreferrer">VedaPulse.com</a> and <a href="https://healeex.com/products/healeex?ref=MO15&variant=62707544162653" target="_blank" rel="noopener noreferrer">Healeex.com</a>. We handle curation, training and after-sales support.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I get started?</summary>
+            <div class="faq-item-answer">
+              <p>Write to <a href="mailto:i@mityaorlov.ru">i@mityaorlov.ru</a> or message us on Telegram (<a href="https://t.me/Mitya_Orlov" target="_blank" rel="noopener noreferrer">@Mitya_Orlov</a>). Tell us your practice and goals — we come back with concrete next steps including pricing from the manufacturer and a training plan.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="faq-group">
+          <h3 class="faq-group-title">VedaPulse</h3>
+
+          <details class="faq-item">
+            <summary>What does VedaPulse actually measure?</summary>
+            <div class="faq-item-answer">
+              <p>It captures heartbeat R-R intervals through a fingertip sensor and decodes them through three frameworks: Western HRV mathematics, Ayurvedic constitution (Vata-Pitta-Kapha), and TCM organ meridian energy. Five minutes, three perspectives.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is it a medical device?</summary>
+            <div class="faq-item-answer">
+              <p>VedaPulse is a wellness assessment tool used by integrative practitioners, Ayurvedic and TCM therapists, sports coaches, and biofeedback specialists. It is not a substitute for medical diagnosis. Check the manufacturer documentation for regulatory status in your country.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What about the rest of the VedaPulse ecosystem?</summary>
+            <div class="faq-item-answer">
+              <p>VedaPulse is a family of five devices: Professional (diagnostics), TES (transcranial stimulation), VedaLaser, VedaQuantum (multi-modal physiotherapy), and VedaEHF. See the <a href="vedapulse.html#devices">ecosystem section</a> for an overview.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="faq-group">
+          <h3 class="faq-group-title">Healeex Synergotron</h3>
+
+          <details class="faq-item">
+            <summary>What is plasma therapy?</summary>
+            <div class="faq-item-answer">
+              <p>The Healeex Synergotron generates a plasma electromagnetic field that stimulates cellular regeneration, reduces inflammation, and accelerates recovery. Two modes: Plasma Mode for surface tissue, Deep Mode for sub-dermal protocols.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Who uses it?</summary>
+            <div class="faq-item-answer">
+              <p>Physiotherapists, sports medicine doctors, integrative practitioners, and wellness centres. Common applications: post-surgical and sports injury recovery, chronic pain, arthritis, dermatology, neurological rehab.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is it safe?</summary>
+            <div class="faq-item-answer">
+              <p>Healeex is non-invasive and pharmacology-free. Training and contraindication awareness are essential — both are included with the device.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="faq-group">
+          <h3 class="faq-group-title">Training, Support &amp; Warranty</h3>
+
+          <details class="faq-item">
+            <summary>Is training included?</summary>
+            <div class="faq-item-answer">
+              <p>Yes. Every device ships with onboarding: clinical protocols, certification paths where applicable, and direct access to a practitioner who walks you through your first sessions.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How does technical support work?</summary>
+            <div class="faq-item-answer">
+              <p>Direct line to a practitioner, not a generic call centre. Email or WhatsApp; we coordinate with the manufacturer for hardware issues.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What about warranty and shipping?</summary>
+            <div class="faq-item-answer">
+              <p>Full manufacturer warranty (repair, parts, software updates). Shipping is handled directly by the manufacturers — both VedaPulse and Healeex ship to 50+ countries. We coordinate the order regardless of your location.</p>
+            </div>
+          </details>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT MINI ===== -->
+  <section id="contact" class="cta-section dark-plate section-wrapper">
+    <div class="container">
+      <div class="contact-mini-content motion-stagger">
+        <p class="eyebrow text-gold mb-sm">Contact</p>
+        <h2 class="display-3" style="color:var(--cream); margin-bottom: 1rem;">Want to learn more?</h2>
+        <p class="body-xl" style="color: rgba(245,240,232,0.75);">
+          Write to us directly — we'll come back to you with information, pricing details from the manufacturers, and training options.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:i@mityaorlov.ru" class="contact-link contact-link-primary" aria-label="Send email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="M3 7l9 7 9-7"/>
+            </svg>
+            i@mityaorlov.ru
+          </a>
+          <a href="https://t.me/Mitya_Orlov" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Send Telegram message">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8l-1.68 7.92c-.12.56-.48.7-.96.44l-2.64-1.96-1.28 1.24c-.14.14-.26.26-.52.26l.18-2.68 4.74-4.28c.2-.18-.04-.28-.32-.1L7.6 14.84 5.04 14c-.56-.18-.58-.56.12-.82l10.34-3.98c.46-.18.86.1.14.6z"/>
+            </svg>
+            @Mitya_Orlov
+          </a>
+          <a href="https://wa.me/79213347290" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Send WhatsApp message">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-1 1.1-.2.2-.4.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.8-.8-1.4-1.7-1.5-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.6-.5h-.6c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.5-.2zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.7 0-3.3-.5-4.6-1.3l-.3-.2-3.3.9.9-3.2-.2-.3C3.5 14.6 3 13.3 3 12c0-5 4-9 9-9s9 4 9 9-4 9-9 9z"/>
+            </svg>
+            +7 921 334 72 90
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer id="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">mitya<span>-orlov</span></a>
+        <p>Official distribution of bioenergetic wellness technologies — curated by MSc. Dmitry Orlov.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#for-whom">For Whom</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#faqs">FAQs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="vedapulse.html">VedaPulse</a></li>
+          <li><a href="healeex.html">Healeex Synergotron</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#legal">Legal Notice</a></li>
+          <li><a href="#disclaimer">Disclaimer</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-legal">© 2026 mitya-orlov. All rights reserved.</p>
+      <p class="footer-legal">Informational site only — no payments processed here. All purchases go directly to the producers (VedaPulse, Healeex). Some outbound links are affiliate links.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

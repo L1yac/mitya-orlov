@@ -1,0 +1,8 @@
+# Clean URLs (no .html in address bar)
+/about            /about.html         200
+/vedapulse        /vedapulse.html     200
+/healeex          /healeex.html       200
+
+# Legacy: FAQs page was moved into index anchor
+/faqs             /#faqs              301
+/faqs.html        /#faqs              301
